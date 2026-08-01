@@ -4,6 +4,8 @@ Reusable **App Store Connect + RevenueCat + Apple Developer** readiness kit for 
 
 Use this repo as the canonical process: copy templates into each app’s `docs/`, fill IDs once, then run playbooks with **RevenueCat MCP**, **ASC API** (where supported), and **Browser automation** for Apple UI wizards.
 
+**Repository:** https://github.com/Mydigitalarchitect/app-store-bootstrap
+
 ## Quick start (new app)
 
 1. Copy templates into your app:

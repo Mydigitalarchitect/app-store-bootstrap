@@ -2,7 +2,7 @@
 
 Last updated: {{DATE}}
 
-> Copy from [app-store-bootstrap](https://github.com/theramate1-bit/app-store-bootstrap). Fill `docs/app-store-config.yaml` first, then check items off here.
+> Copy from [app-store-bootstrap](https://github.com/Mydigitalarchitect/app-store-bootstrap). Fill `docs/app-store-config.yaml` first, then check items off here.
 
 ## Checklist
 
