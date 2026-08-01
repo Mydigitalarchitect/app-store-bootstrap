@@ -1,0 +1,67 @@
+# Copy to your-app/docs/app-store-config.yaml and fill before running playbooks.
+
+app:
+  display_name: "My App"                    # On device
+  store_name: "My App: Subtitle Line"     # App Store listing (≤30 chars name part)
+  subtitle: "One line value prop"           # ≤30 chars
+  bundle_id: "com.example.myapp"
+  widget_bundle_id: ""                    # Optional: com.example.myapp.widget
+  app_group: ""                           # Optional: group.com.example.myapp
+  sku: "myapp-ios"
+  team_id: "XXXXXXXXXX"
+  category_primary: "Entertainment"
+  category_secondary: ""
+  copyright: "2026 Your Company Ltd"
+  marketing_version: "1.0"
+  build_number: "1"
+
+urls:
+  privacy: "https://your-app.example.com/privacy"
+  support: "https://your-app.example.com/support"
+  marketing: ""                           # Optional
+
+asc:
+  app_id: ""                              # ASC numeric app ID after create
+  subscription_group_name: "Premium"
+  subscription_group_id: ""
+
+revenuecat:
+  project_id: ""
+  ios_app_id: ""                          # RC internal app id (apped...)
+  entitlement_id: "premium"
+  offering_id: "default"
+  public_sdk_key: "appl_..."
+  asc_api_key_id: ""                      # UV... (link in RC, never commit .p8)
+  iap_key_id: ""                          # M4... (link in RC)
+
+subscriptions:
+  weekly:
+    product_id: "com.example.myapp.premium.weekly"
+    asc_product_id: ""
+    price_usd: "2.99"
+    trial: null
+  yearly:
+    product_id: "com.example.myapp.premium.yearly"
+    asc_product_id: ""
+    price_usd: "29.99"
+    trial_days: 7
+
+privacy:
+  # RevenueCat subscription apps — typical ASC App Privacy answers
+  collects_user_id: true
+  collects_purchase_history: true
+  linked_to_identity: true
+  used_for_tracking: false
+  purpose: "App Functionality"
+  third_party: "RevenueCat"
+
+age_rating:
+  # Answer No / None for all unless app truly has the content
+  notes: "Pet/utility apps with IAP only → typically 4+"
+
+encryption:
+  uses_non_exempt_encryption: false       # Info.plist ITSAppUsesNonExemptEncryption
+
+flags:
+  skip_store_screenshots: false
+  skip_subscription_review_screenshots: false

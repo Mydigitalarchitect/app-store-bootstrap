@@ -1,0 +1,38 @@
+---
+description: App Store bootstrap — MCP, Browser, and ASC readiness playbooks
+alwaysApply: true
+---
+
+# App Store Bootstrap
+
+When helping ship an iOS app to the App Store, follow [app-store-bootstrap](https://github.com/theramate1-bit/app-store-bootstrap):
+
+## Order of operations
+
+1. Fill `docs/app-store-config.yaml` (from `templates/app-config.example.yaml`).
+2. Copy templates into app `docs/`; track status in `APP_STORE_READINESS.md`.
+3. Run playbooks **01 → 06** in order.
+
+## Tool choice
+
+| Task | Tool |
+|------|------|
+| RevenueCat project, paywall, ASC key linking | RevenueCat MCP |
+| Subscription **pricing**, App Privacy, Age Rating | Browser (@Browser) |
+| Archive / upload | Xcode (human) |
+
+## Non-negotiables
+
+- **Pricing contract** — same product IDs and prices in ASC, RevenueCat, paywall, App Review notes.
+- **App Privacy** — must match privacy policy; RevenueCat apps typically User ID + Purchase History, linked, App Functionality, not tracking.
+- **Never commit** `.p8` API keys — Key IDs in docs only.
+- **Official docs** — [`references/official-links.md`](references/official-links.md) over memory.
+
+## Browser ASC quirks
+
+- Modal radio clicks may fail — use CDP `Runtime.evaluate` to select radios.
+- Developer Portal App Groups modal must be completed before Save.
+
+## Reference app
+
+Filled example: `examples/pixel-buddy/`.

@@ -1,0 +1,6 @@
+.DS_Store
+*.p8
+*.pem
+.env
+.env.*
+**/app-store-config.yaml
